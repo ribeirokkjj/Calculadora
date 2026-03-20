@@ -1,0 +1,50 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+
+        <div class="calculadora">
+
+        <div>
+            <div class="fromGroup">
+
+                <label for="numero1">Primeiro Número</label>
+                <input type="text" id="numero1" placeholder="Digite um número" autocomplete="off">
+
+            </div>
+
+            <div class="fromGroup">
+
+                <label for="numero1">Segundo Número</label>
+                <input type="text" id="numero2" placeholder="Digite um número" autocomplete="off">
+
+            </div>
+        </div>
+
+
+    <div class="botoes">
+
+                <button class="botao botaoSoma" onclick="soma()">Soma (+)</button>
+                <button class="botao botaoSubtracao" onclick="subtracao()">Subtração (-)</button>
+                <button class="botao botaoMultiplicacao" onclick="multiplicacao()">Multiplicação (x)</button>
+                <button class="botao botaoDivisao" onclick="divisao()">Divisão (/)</button>
+
+    </div>
+
+<div class="resultado">
+    <p> Resultado: <span id="resultado"></span></p>
+</div>
+
+<button class="limpar" onclick="limpar()">Limpar</button>
+
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
